@@ -1,13 +1,28 @@
----
-Title: openstack-automation-saltstack
-Description: This project is owned by HCL Tech System Software team to support the automated installation of OpenStack using SaltStack.
-Owner of the Project: HCL Tech System Software Team
-Contributor: HCL Tech System Software Team
-Mail To: hcl_ss_oss@hcl.com
-Tags: Automation of OpenStack, OpenStack automation using saltstack, HCL in OpenStack automation, Installation support for OpenStack
-Created:  2016 Sep 20
-Modified: 2018 Jun 13
----
+openstack-automation-saltstack
+==============================
+Description
+===========
+This project is owned by HCL Tech System Software team to support the automated installation of OpenStack using SaltStack.
+
+Owner of the Project
+====================
+HCL Tech System Software Team
+
+Contributor
+===========
+HCL Tech System Software Team
+
+Mail To
+=======
+hcl_ss_oss@hcl.com
+
+Created
+=======
+2016 Sep 20
+
+Modified
+========
+2018 Jun 13
 
 openstack-automation-saltstack
 ==============================
